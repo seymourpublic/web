@@ -177,7 +177,6 @@ export const products: Product[] = [
     description:
       "A scam checker for South Africa. Look up a website, phone number, email or business, or paste a message and see its warning signs. If the worst has happened, ask what to do next: every step links to the official page it came from.",
     slot: "Product visual — Waitabit",
-    badge: "Demo",
     url: "https://waitabit.onrender.com",
     screens: [
       { src: "/work/waitabit/01-home.jpg", caption: "Check a website, number, email or business." },
