@@ -105,6 +105,11 @@ export const products: Product[] = [
     tagline: "Your files, organized like thought.",
     description:
       "A Windows file manager with tabs, two panes and light and dark themes.",
+    download: {
+      label: "Download Scroll for Windows",
+      href: "/downloads/Scroll-Setup.msi",
+      note: "Version 1.0.0, 0.7 MB, free. Windows 10 or later, 64-bit. Needs Microsoft's free .NET 9 Desktop Runtime; if it is missing, Scroll links you to it on first launch. The installer is not yet code-signed, so Windows may ask you to confirm.",
+    },
     slot: "Product visual — Scroll",
     logo: "/brand/scroll.png",
     screens: [
