@@ -185,7 +185,7 @@ export const products: Product[] = [
       { src: "/work/waitabit/04-reported.jpg", caption: "Reported scams, by type and province." },
       { src: "/work/waitabit/05-practise.jpg", caption: "Practise telling a scam from the real thing." },
     ],
-    screensNote: "Captured from the demo. The listings and messages are made up.",
+    screensNote: "The listings and messages shown are made up.",
   },
   {
     name: "All Grace Properties",
